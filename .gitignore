@@ -261,3 +261,10 @@ com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
 fabric.properties
+
+# Local application data (detection history may contain plate readings) ----------------------------------------------
+anpr_detection_history.db
+*.db
+*.sqlite
+*.sqlite3
+.env
